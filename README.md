@@ -23,7 +23,7 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 
 # 🛠️ How to Use This Project
 
-1. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+1. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook (or VSCODE)**
 
     This file contains:
 
